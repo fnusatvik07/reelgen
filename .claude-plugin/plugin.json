@@ -1,0 +1,10 @@
+{
+  "name": "reelgen",
+  "version": "0.1.0",
+  "description": "Turn a long talk, webinar, or screen-share video into branded vertical reels: word-level karaoke captions, automatic pause removal, AI-generated covers, and a watch-the-full-video end card.",
+  "author": {
+    "name": "Datasense",
+    "url": "https://www.youtube.com/@Senseofdata"
+  },
+  "keywords": ["reels", "shorts", "video", "captions", "ffmpeg", "whisper", "youtube"]
+}

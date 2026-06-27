@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+*.wav
+*.16k.wav
+.DS_Store

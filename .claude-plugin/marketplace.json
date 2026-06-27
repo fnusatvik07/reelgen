@@ -1,0 +1,14 @@
+{
+  "name": "datasense-reelgen",
+  "owner": {
+    "name": "Datasense",
+    "url": "https://www.youtube.com/@Senseofdata"
+  },
+  "plugins": [
+    {
+      "name": "reelgen",
+      "source": "./",
+      "description": "Turn long talks and screen-share videos into branded vertical reels with karaoke captions, pause removal, AI covers, and end cards."
+    }
+  ]
+}
