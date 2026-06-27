@@ -44,11 +44,11 @@ A 16:9 YouTube thumbnail for the full video:
 In Claude Code:
 
 ```
-/plugin marketplace add YOUR_GITHUB_USERNAME/reelgen
+/plugin marketplace add fnusatvik07/reelgen
 /plugin install reelgen
 ```
 
-Replace `YOUR_GITHUB_USERNAME` with the account this repo lives under.
+Replace `fnusatvik07` with the account this repo lives under.
 
 ## Use
 
